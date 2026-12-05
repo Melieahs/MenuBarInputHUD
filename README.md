@@ -218,3 +218,9 @@ log stream --predicate 'subsystem == "com.example.MenuBarInputHUD"' --level debu
 1. 菜单栏图标 → 退出；
 2. 删除 `MenuBarInputHUD.app`；
 3. `./scripts/reset-permissions.sh` 清理辅助功能里的残留记录。
+
+---
+
+## 许可证
+
+[MIT License](LICENSE) © 2026 Melieahs —— 可自由使用、修改、分发，保留版权声明即可。
